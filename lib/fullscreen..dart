@@ -17,7 +17,7 @@ class Fullscreen extends StatefulWidget {
 class _FullscreenState extends State<Fullscreen> {
 
 
-Future<void> getwallpaper() async{
+ getwallpaper() async{
   // Create instance
 final wallpaperManager = WallpaperManagerFlutter();
 
